@@ -1,0 +1,9 @@
+{
+  "name": "casing",
+  "version": "0.0.1",
+  "workspaces": [
+    "packages/*"
+  ],
+  "private": true,
+  "scripts": {}
+}

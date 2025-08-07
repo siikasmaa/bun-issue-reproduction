@@ -1,0 +1,21 @@
+{
+  "lockfileVersion": 1,
+  "workspaces": {
+    "": {
+      "name": "casing",
+    },
+    "packages/camelCase": {
+      "name": "camel-case",
+      "version": "0.0.1",
+    },
+    "packages/kebab-case": {
+      "name": "kebab-case",
+      "version": "0.0.1",
+    },
+  },
+  "packages": {
+    "camel-case": ["camel-case@workspace:packages/camelCase"],
+
+    "kebab-case": ["kebab-case@workspace:packages/kebab-case"],
+  }
+}

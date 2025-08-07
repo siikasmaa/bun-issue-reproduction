@@ -1,0 +1,7 @@
+{
+  "name": "kebab-case",
+  "version": "0.0.1",
+  "scripts": {
+    "test": "echo \"Hello from kebab-case\""
+  }
+}
